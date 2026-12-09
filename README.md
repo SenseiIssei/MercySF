@@ -258,7 +258,7 @@ A program that plays *Shakes & Fidget* for you: the repetitive daily tasks run o
 No. It is a standalone application that talks to the same official servers your browser talks to, sending the same requests the game itself sends. Nothing is injected into the game client and nothing is patched.
 
 **Does it cost anything?**
-No. Every module is unlocked for everyone, with no licence key, no supporter tier and no trial.
+No. Every module is unlocked for everyone, with no licence key, no supporter tier and no trial. If Mercy SF saves you time, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
 
 **Which platforms?**
 Windows, macOS on both Apple Silicon and Intel, and Linux on x64 and ARM64, plus a headless CLI build for servers and a Raspberry Pi. An Android app (beta) connects to a Mercy SF you run elsewhere.
