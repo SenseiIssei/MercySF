@@ -4,7 +4,7 @@
 
 # Mercy SF
 
-### A free Shakes & Fidget bot for Windows, macOS and Linux
+### A free Shakes & Fidget bot for Windows, macOS, Linux and Android
 
 [![Website](https://img.shields.io/badge/Website-mercysf.app-e01020?style=for-the-badge&labelColor=0a0708)](https://mercysf.app/)
 [![Download](https://img.shields.io/badge/Download-Windows%20·%20macOS%20·%20Linux-e01020?style=for-the-badge&labelColor=0a0708)](https://mercysf.app/downloads)
@@ -63,8 +63,8 @@ Twenty-six modules, each with a page in the documentation explaining what it dec
 | --- | --- |
 | **Quests, tavern, expeditions** | Ranks the three quests on offer by reward per second rather than by raw reward, handles beer and the thirst for adventure, and prefers an expedition where the server has them |
 | **Dungeons, Twister and Tower** | Simulates the current enemy of every open dungeon and fights the one it is most likely to win, so a free fight is never spent on a loss |
-| **Fortress** | Gathers wood, stone and silver, searches the gem mine, queues building upgrades (each building can be capped at a level you choose), and runs attacks when you allow them |
-| **Underworld** | Collects souls and silver, upgrades buildings, and respects your build caps |
+| **Fortress** | Gathers wood, stone and gold, searches the gem mine, queues building upgrades (each building can be capped at a level you choose), and runs attacks when you allow them |
+| **Underworld** | Collects souls and gold, upgrades buildings, and respects your build caps |
 | **Pets** | Feeding, pet dungeons, pet arena and habitat exploration |
 | **Daily rewards** | Calendar, wheel of fortune, dice game, toilet and the mount, plus coupon codes |
 
@@ -154,13 +154,13 @@ A bot that says "waiting" is very hard to trust. Mercy SF names the opponent it 
 
 There is also an **anonymous mode**: one switch in the header hides every name in the app, your characters, your accounts, opponents, guilds and the logs, so a screenshot can be shared as it is. Names are replaced by a stable stand-in rather than blanked, so you can still tell whether the player who beat you twice was the same player.
 
-## Ten languages
+## Many languages
 
-The app, the website and all thirty documentation pages are available in:
+The app speaks 36 languages. The website and all thirty documentation pages are available in ten:
 
 English &nbsp;·&nbsp; [Deutsch](https://mercysf.app/docs/de/) &nbsp;·&nbsp; [Français](https://mercysf.app/docs/fr/) &nbsp;·&nbsp; [Español](https://mercysf.app/docs/es/) &nbsp;·&nbsp; [Italiano](https://mercysf.app/docs/it/) &nbsp;·&nbsp; [Polski](https://mercysf.app/docs/pl/) &nbsp;·&nbsp; [Čeština](https://mercysf.app/docs/cs/) &nbsp;·&nbsp; [Русский](https://mercysf.app/docs/ru/) &nbsp;·&nbsp; [日本語](https://mercysf.app/docs/ja/) &nbsp;·&nbsp; [中文](https://mercysf.app/docs/zh/)
 
-Release notes are written in all ten before a version ships, not translated afterwards.
+Release notes are written in all 36 before a version ships, not translated afterwards.
 
 ## What it costs to run
 
