@@ -2,6 +2,17 @@
 
 Every release of Mercy SF, newest first. The same list in 36 languages: [mercysf.app/changelog](https://mercysf.app/changelog)
 
+## 2.30.34 (2026-12-22)
+
+- Legendary Dungeon: after a death the bot buys 20% life with mushrooms only once now, the rest heals by itself. Before, it could buy a full heal within a second. New setting "Revives per death in the dungeon"; reviving with mushrooms stays off by default.
+- Legendary Dungeon: if "Most mushrooms per dungeon run" was on 0 (unlimited), it is set to 50 once, because 0 read like "none". If you want no limit, set it to 0 again and it stays.
+- Coupons: a Legendary Dungeon code is redeemed only after the character has entered the dungeon. Good codes also stay on the shared list longer, so more characters get them.
+- Mushroom limit: everything spent within one round now counts at once. Before, an expedition that skipped several waits could go over your limit.
+- Toilet and potions: the item from a flush is kept if you would wear it, have locked it or never sell its kind. Locked potions and "never sell potions" are respected everywhere.
+- Pets: a pet arena without an opponent around the server's midnight no longer makes the bot sign in again.
+- The bot writes far less to your disk: statistics are added as they come in instead of being saved in full every 30 seconds.
+- Behind the scenes: we are testing a mode in which the bot asks the game less often while a character has nothing to do. It is switched off for you, so nothing changes in how your bot plays.
+
 ## 2.30.31 (2026-12-22)
 
 - Daily tasks: the task to win without a weapon is done now. For one free fight the weapon comes off, the bot beats a much weaker player and puts it straight back on. Nothing can sell or dismantle the weapon meanwhile, and it costs no mushrooms.
