@@ -37,7 +37,7 @@ It is a standalone desktop application, not a game mod. It signs in through the 
 
 </div>
 
-> This repository is the public home of the project and exists to point you at the website. The application itself is distributed from **[mercysf.app/downloads](https://mercysf.app/downloads)**.
+> This repository is the public home of the project. The application is distributed from **[mercysf.app/downloads](https://mercysf.app/downloads)**, and every version is also under [Releases](https://github.com/SenseiIssei/MercySF/releases/latest) here.
 
 ## Download
 
@@ -65,7 +65,8 @@ Twenty-six modules, each with a page in the documentation explaining what it dec
 | **Dungeons, Twister and Tower** | Simulates the current enemy of every open dungeon and fights the one it is most likely to win, so a free fight is never spent on a loss |
 | **Fortress** | Gathers wood, stone and gold, searches the gem mine, queues building upgrades (each building can be capped at a level you choose), and runs attacks when you allow them |
 | **Underworld** | Collects souls and gold, upgrades buildings, and respects your build caps |
-| **Pets** | Feeding, pet dungeons, pet arena and habitat exploration |
+| **Pets** | Feeding, pet dungeons, pet arena and habitat exploration, plus an optional hunt for the pets you still lack |
+| **Daily tasks** | Works on the open tasks on purpose: the opponent class, the habitat or the quest place a task asks for, even the win without a weapon |
 | **Daily rewards** | Calendar, wheel of fortune, dice game, toilet and the mount, plus coupon codes |
 
 ### Fighting, with a reason
@@ -93,7 +94,7 @@ This is the part most bots leave out, and the part that costs the most clicks to
 | --- | --- |
 | **World Boss** | Keeps the catapult loaded, re-aims at the weak point, buys upgrades and collects the chests. It never pays in mushrooms, and it stops buying permanently for an account if it ever sees one move |
 | **Hellevator** | Climbs on key cards and buys a treat from Beelzebub's Emporium once a fight is actually lost, because a treat lasts two floors and one bought at the bottom helps where no help was needed |
-| **Legendary Dungeon** | Doors, encounters, blessings and curses, with three separate ceilings on what reviving may cost |
+| **Legendary Dungeon** | Doors, encounters, blessings and curses, with three separate ceilings on what reviving may cost. Pick a strategy: Mercy SF's own, which learns from measured runs, the rules of the S&F Tavern guide, or one you build yourself |
 | **Event detection** | Works out which event is genuinely running instead of firing at one that closed on Sunday, which is harder than it sounds because the server keeps sending the data afterwards |
 
 <div align="center">
@@ -160,7 +161,7 @@ The app speaks 36 languages. The website and all thirty documentation pages are 
 
 English &nbsp;·&nbsp; [Deutsch](https://mercysf.app/docs/de/) &nbsp;·&nbsp; [Français](https://mercysf.app/docs/fr/) &nbsp;·&nbsp; [Español](https://mercysf.app/docs/es/) &nbsp;·&nbsp; [Italiano](https://mercysf.app/docs/it/) &nbsp;·&nbsp; [Polski](https://mercysf.app/docs/pl/) &nbsp;·&nbsp; [Čeština](https://mercysf.app/docs/cs/) &nbsp;·&nbsp; [Русский](https://mercysf.app/docs/ru/) &nbsp;·&nbsp; [日本語](https://mercysf.app/docs/ja/) &nbsp;·&nbsp; [中文](https://mercysf.app/docs/zh/)
 
-Release notes are written in all 36 before a version ships, not translated afterwards.
+Release notes are written in all 36 before a version ships, not translated afterwards. The English ones are also in [CHANGELOG.md](CHANGELOG.md).
 
 ## What it costs to run
 
