@@ -2,6 +2,15 @@
 
 Every release of Mercy SF, newest first. The same list in 36 languages: [mercysf.app/changelog](https://mercysf.app/changelog)
 
+## 2.30.35 (2026-12-25)
+
+- New private server: CalamariSF can be picked in the direct login and has its own rules and settings. Mushrooms are not spent there until you allow it for this server. Its rules forbid bots and allow at most two accounts per IP, so you play there at your own risk.
+- Private servers: new settings tab with limits of their own for mushrooms, beer, shop, wheel, fortress and more, up to unlimited. They never apply on official servers.
+- Wheel of Fortune: on a Lucky Day your event limit (up to 40 spins) now also counts without the event planner. Before, the bot stopped at 20.
+- Legendary Dungeon: the bot picks doors by how much life they are likely to cost and calculates stones, curses and blessings correctly. It also spends its last key if that avoids a trap.
+- Fortress: an opponent under a shield is left alone for an hour instead of being attacked again and again.
+- Direct login: an address copied from the browser now works, and a wrong address gets a clear message.
+
 ## 2.30.34 (2026-12-22)
 
 - Legendary Dungeon: after a death the bot buys 20% life with mushrooms only once now, the rest heals by itself. Before, it could buy a full heal within a second. New setting "Revives per death in the dungeon"; reviving with mushrooms stays off by default.
