@@ -2,6 +2,14 @@
 
 Every release of Mercy SF, newest first. The same list in 36 languages: [mercysf.app/changelog](https://mercysf.app/changelog)
 
+## 2.30.36 (2026-12-27)
+
+- City Guard: the watch now also starts while the pet hunt or a set quest start time is saving the thirst for adventure. The shift ends before the hunt or the quests begin.
+- Quests on private servers: the bot no longer waits for the arena before every quest. The tavern page shows what it is waiting for and how much thirst for adventure is left.
+- Fortress: when the server takes no more units of a kind, the bot stops ordering them all the time and goes on with the upgrades.
+- CalamariSF: the bot now sees what the companions are wearing. It gives them better gear and sells what nobody needs, instead of keeping everything in the bag.
+- Statistics: expeditions now show the experience and gold they really brought. If nothing is recorded, the page says why.
+
 ## 2.30.35 (2026-12-25)
 
 - New private server: CalamariSF can be picked in the direct login and has its own rules and settings. Mushrooms are not spent there until you allow it for this server. Its rules forbid bots and allow at most two accounts per IP, so you play there at your own risk.
